@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.12)
+project(benchmark_notebook_cpp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(benchmark_stats_tests cpp/tests/test.cpp)
+target_include_directories(benchmark_stats_tests PRIVATE cpp/include)
+enable_testing()
+add_test(NAME benchmark_stats_tests COMMAND benchmark_stats_tests)
